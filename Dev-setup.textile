@@ -1,0 +1,17 @@
+Here are the steps to set up the development environment:
+
+# Install dependencies 
+<pre><code>bundle install
+sudo apt-get install python-pygments</code></pre>
+
+# Setup the dummy host app
+<pre><code>cd spec/dummy
+bundle exec rake db:create
+bundle exec rake db:migrate
+RAILS_ENV=test bundle exec rake db:migrate</code></pre>
+
+# To run the specs <pre><code>bundle exec rspec</code></pre> or <pre><code>bundle exec guard</code></pre> from the root directory
+
+# To run the dummy host app
+<pre><code>cd spec/dummy
+bundle exec rails server</code></pre>
