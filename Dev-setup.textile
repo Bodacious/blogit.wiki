@@ -1,15 +1,31 @@
 Here are the steps to set up the development environment:
 
-# Install dependencies 
+h1. Installing dependencies:
+
+h2. Linux:
+
 <pre><code>bundle install
 sudo apt-get install python-pygments</code></pre>
 
-# Setup the dummy host app
+h2. Mac OS X:
+
+<pre><code>python --version</code></pre>
+
+Download the Setuptools package corresponding to your version of Python; e.g. `setuptools-0.6c11-py2.7.egg` for Python 2.7.x. You will need your root password:
+
+<pre><code>sudo sh setuptools-0.6c11-py2.7.egg
+sudo easy_install Pygments</code></pre>
+
+h1. Setup the dummy host app:
+
 <pre><code>cd spec/dummy
 bundle exec rake db:create db:migrate db:test:prepare</code></pre>
 
-# To run the specs <pre><code>bundle exec rspec</code></pre> or <pre><code>bundle exec guard</code></pre> from the root directory
+h1. Run the specs:
 
-# To run the dummy host app
+<pre><code>bundle exec rspec</code></pre> or <pre><code>bundle exec guard</code></pre> from the root directory
+
+h1. Run the dummy app:
+
 <pre><code>cd spec/dummy
 bundle exec rails server</code></pre>
