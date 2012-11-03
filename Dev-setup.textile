@@ -6,9 +6,7 @@ sudo apt-get install python-pygments</code></pre>
 
 # Setup the dummy host app
 <pre><code>cd spec/dummy
-bundle exec rake db:create
-bundle exec rake db:migrate
-RAILS_ENV=test bundle exec rake db:migrate</code></pre>
+bundle exec rake db:create db:migrate db:test:prepare</code></pre>
 
 # To run the specs <pre><code>bundle exec rspec</code></pre> or <pre><code>bundle exec guard</code></pre> from the root directory
 
