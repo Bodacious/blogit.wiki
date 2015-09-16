@@ -33,16 +33,6 @@ Blogit.configure do |config|
   # controller using AJAX calls.
   config.ajax_comments = true
 
-  # If set to true, the create, edit, update and destroy actions
-  # will be included on Blogit::PostsController. If set to false, you'll have to set these 
-  # yourself elsewhere in the app. This is useful if you're using Active Admin for example.
-  config.include_admin_actions = true
-
-  # If set to true, links for new posts, editing posts and deleting comments
-  # will be available. If set to false, you'll have to set these 
-  # yourself in the templates.
-  config.include_admin_links = true
-
   # The default format for parsing the blog content.
   config.default_parser = :markdown
 
